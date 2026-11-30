@@ -7,7 +7,7 @@ Proyecto integrador de DS1406 Tecnología Backend (Laravel + PostgreSQL).
 - Composer 2 y PostgreSQL
 
 ## Instalación
-1. git clone https://github.com/ktorre251ds28-collab/posta-salud..git
+1. git clone https://github.com/hcondori251ds07-cmyk/posta-salud
 2. cd posta-salud
 3. composer install
 4. copy .env.example .env
@@ -16,7 +16,7 @@ Proyecto integrador de DS1406 Tecnología Backend (Laravel + PostgreSQL).
 7. php artisan migrate
 8. php artisan serve
 
-Autor: KELLY IDANIA TORRE MAMANI
+Autor: Henry deyvis condori villa
 ## Datos de prueba
 Comando: php artisan migrate:fresh --seed
 
