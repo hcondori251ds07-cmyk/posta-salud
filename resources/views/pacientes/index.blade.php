@@ -1,23 +1,25 @@
 @extends('layouts.app')
- 
+
 @section('titulo', 'Pacientes')
- 
+
 @section('contenido')
     <hgroup>
         <h1>Pacientes</h1>
         <p>{{ $pacientes->total() }} pacientes encontrados</p>
     </hgroup>
- 
+
     <form method="GET" action="{{ route('pacientes.index') }}" role="search">
         <input type="search" name="buscar" value="{{ $buscar }}"
                placeholder="Buscar por DNI o apellidos">
         <button type="submit">Buscar</button>
     </form>
- 
-    <p>
-        <a href="{{ route('pacientes.create') }}" role="button">+ Registrar paciente</a>
-    </p>
- 
+
+    @if (auth()->user()->tieneRol('administrador', 'recepcion'))
+        <p>
+            <a href="{{ route('pacientes.create') }}" role="button">+ Registrar paciente</a>
+        </p>
+    @endif
+
     <table>
         <thead>
             <tr>
